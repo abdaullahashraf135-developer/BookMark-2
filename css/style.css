@@ -1,0 +1,194 @@
+/* global style */
+
+h1::selection {
+    background-color: #e945608d;
+}
+
+p::selection {
+    background-color: #e945608d;
+}
+
+h2::selection {
+    background-color: #0F3460;
+}
+
+label::selection {
+    background-color: #0F3460;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    margin: 0;
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+    color: #eee;
+}
+
+
+/* Header */
+
+header {
+    text-align: center;
+    padding: 40px 20px;
+    background: #0f3460;
+    color: #fff;
+    border-bottom: 3px solid #e94560;
+}
+
+header h1 {
+    font-size: 50px;
+    margin: 0;
+    background: linear-gradient(to right, #0F3460 0% 20%, white);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: "Righteous", cursive;
+}
+
+header p {
+    font-size: 16px;
+    background: linear-gradient(to right, #0F3460 0% 20%, white);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: "Righteous", cursive;
+}
+
+
+/* Form section */
+
+.form-container {
+    background: #1b1b2f;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px #0005;
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #e94560;
+    font-family: "Righteous", cursive;
+}
+
+.input-group {
+    margin: 15px 0;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    font-family: "Righteous", cursive;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    background: #16213e;
+    color: #fff;
+    font-size: 15px;
+}
+
+textarea {
+    resize: none;
+    height: 80px;
+}
+
+#submitBtn {
+    display: block;
+    margin: 25px auto 0;
+    background: #e94560;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#submitBtn:hover {
+    background: #ff5678;
+}
+
+
+/* Table */
+
+.table-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    background: #1b1b2f;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px #0005;
+}
+
+.table-container h2 {
+    text-align: center;
+    color: #e94560;
+    margin-bottom: 20px;
+    font-family: "Righteous", cursive;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #fff;
+}
+
+th,
+td {
+    padding: 12px;
+    text-align: center;
+    font-family: "Righteous", cursive;
+}
+
+th {
+    background: #0f3460;
+    color: #e94560;
+    font-family: "Righteous", cursive;
+}
+
+tr:nth-child(even) {
+    background: #16213e;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    padding: 6px 12px;
+    font-weight: 600;
+    transition: 0.3s;
+    font-family: "Righteous", cursive;
+}
+
+.visit {
+    background: #0a9396;
+    color: white;
+    font-family: "Righteous", cursive;
+}
+
+.edit {
+    background: #3a86ff;
+    color: white;
+    font-family: "Righteous", cursive;
+}
+
+.delete {
+    background: #e63946;
+    color: white;
+    font-family: "Righteous", cursive;
+}
+
+button:hover {
+    opacity: 0.8;
+}
